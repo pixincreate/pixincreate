@@ -37,6 +37,9 @@ Opinionated GrapheneOS with extended capabilities
 * [Gito](https://github.com/pixincreate/gito) — Opinionated GitHub CLI wrapper for PR workflows
 * [Magisk (fork)](https://github.com/pixincreate/magisk) — compatibility fixes for GrapheneOS
 * [Shizuku (fork)](https://github.com/pixincreate/shizuku) — improving usability on restricted devices
+* [Morpheus](https://github.com/pixincreate/morpheus) — my morphe patches with vibes
+* [Morpheus Apps](https://github.com/pixincreate/morpheus-apps) — personal vibed builds of the morpheus patch bundle
+* [charge-guard](https://github.com/pixincreate/charge-guard) — Magisk charge control and diagnostics for Redmi Note 7/7S: stop at 70%, resume at 65%
 
 I tend to work where systems are restrictive or intentionally limited.
 
@@ -47,8 +50,17 @@ I tend to work where systems are restrictive or intentionally limited.
 * [CapSync](https://github.com/pixincreate/capsync) — sync AI workflows across tools
 * [Rig](https://github.com/pixincreate/rig) — one-click machine setup
 * [sesh - opencode-global-sessions](https://github.com/pixincreate/opencode-global-sessions) - Never lose an OpenCode session to the wrong directory again.
+* [opencode-mouth](https://github.com/pixincreate/opencode-mouth) — measure what comes out of your model's mouth (and yours)
+* [skillset](https://github.com/pixincreate/skillset) — engineering AI skills that I use everyday
+* [uji](https://github.com/pixincreate/uji) — God's chosen Coding Harness
+
+---
+
+## Personal Projects
+
 * [Loomaface](https://loomaface.com) — deterministic private facial analysis
 * [Utilly](https://utilly.pages.dev) — developer utilities
+* [P'li](https://pli.pixincreate.dev) — Your cameras. On your terms. Live view, playback, and clips on Android. No ads. No tracking.
 
 ---
 

@@ -1,10 +1,20 @@
 # sloperator
 
-I build developer tools, system-level modifications, and small infrastructure that solve real problems.
+i build small tools that solve real problems — mostly my own.
+
+dev tools, systems, android mods. if something annoys me long enough, it gets automated or rewritten.
 
 ---
 
-## Focus
+## these days
+
+* **P'li** — a private camera app that talks to your own recorders. no vendor cloud, no tracking.
+* keeping the **PixeneOS** builds and **morpheus** patches going
+* engineering AI skills every day — if i do something twice, an agent does it the third time
+
+---
+
+## what i'm into
 
 * Developer tooling (CLI, automation, workflows)
 * Systems programming (Rust, performance, parsing)
@@ -13,50 +23,47 @@ I build developer tools, system-level modifications, and small infrastructure th
 
 ---
 
-## Featured Work
+## the good stuff
 
 ### [zParse](https://github.com/pixincreate/zparse)
 
-Zero-dependency multi-format parser (JSON / TOML / YAML / XML / CSV) in Rust
-→ Focus: performance + unified parsing abstraction
+One parser for JSON, TOML, YAML, XML, and CSV. Zero dependencies — because i could.
 
 ### [KeyWatch](https://github.com/pixincreate/keywatch)
 
-Prevents secrets from being committed into repositories
-→ Built for real-world developer mistakes, not theory
+Stops secrets before they hit the commit. Built for the mistakes people actually make, not theory.
 
 ### [PixeneOS](https://github.com/pixincreate/pixeneos)
 
-Opinionated GrapheneOS with extended capabilities
-→ Automated builds
+GrapheneOS, my way. Built by robots on a schedule.
 
 ---
 
-## Systems / Android Work
+## android & systems
 
-* [Gito](https://github.com/pixincreate/gito) — Opinionated GitHub CLI wrapper for PR workflows
-* [Magisk (fork)](https://github.com/pixincreate/magisk) — compatibility fixes for GrapheneOS
-* [Shizuku (fork)](https://github.com/pixincreate/shizuku) — improving usability on restricted devices
+* [Gito](https://github.com/pixincreate/gito) — gh, but with opinions
+* [Magisk (fork)](https://github.com/pixincreate/magisk) — patched to play nice with GrapheneOS
+* [Shizuku (fork)](https://github.com/pixincreate/shizuku) — improving usability on devices that lock you out
 * [Morpheus](https://github.com/pixincreate/morpheus) — my morphe patches with vibes
 * [Morpheus Apps](https://github.com/pixincreate/morpheus-apps) — personal vibed builds of the morpheus patch bundle
 * [charge-guard](https://github.com/pixincreate/charge-guard) — Magisk charge control and diagnostics for Redmi Note 7/7S: stop at 70%, resume at 65%
 
-I tend to work where systems are restrictive or intentionally limited.
+i tend to work where systems are restrictive or intentionally limited. that's where the fun is.
 
 ---
 
-## Other Projects
+## more tools i actually use
 
-* [CapSync](https://github.com/pixincreate/capsync) — sync AI workflows across tools
-* [Rig](https://github.com/pixincreate/rig) — one-click machine setup
-* [sesh - opencode-global-sessions](https://github.com/pixincreate/opencode-global-sessions) - Never lose an OpenCode session to the wrong directory again.
+* [CapSync](https://github.com/pixincreate/capsync) — my AI skills, synced across every tool i use
+* [Rig](https://github.com/pixincreate/rig) — one-click machine setup. rig the machine up!
+* [sesh - opencode-global-sessions](https://github.com/pixincreate/opencode-global-sessions) — never lose an OpenCode session to the wrong directory again.
 * [opencode-mouth](https://github.com/pixincreate/opencode-mouth) — measure what comes out of your model's mouth (and yours)
-* [skillset](https://github.com/pixincreate/skillset) — engineering AI skills that I use everyday
+* [skillset](https://github.com/pixincreate/skillset) — engineering AI skills that i use everyday
 * [uji](https://github.com/pixincreate/uji) — God's chosen Coding Harness
 
 ---
 
-## Personal Projects
+## personal projects
 
 * [Loomaface](https://loomaface.com) — deterministic private facial analysis
 * [Utilly](https://utilly.pages.dev) — developer utilities
@@ -64,24 +71,24 @@ I tend to work where systems are restrictive or intentionally limited.
 
 ---
 
-## Open Source
+## open source
 
 * Contributions to Hyperswitch (payments infra)
 * Fixes, forks, and modifications where upstream didn’t meet my needs
 
 ---
 
-## Philosophy
+## how i build
 
-* Build tools that are actually used
-* Prefer small, sharp systems over large, vague ones
-* If something is annoying enough, I’ll automate or rewrite it
+* build tools that actually get used — by me first
+* small and sharp beats large and vague
+* if it annoys me long enough, it gets automated or rewritten
 
 ---
 
-## Contact
+## say hi
 
-Open to collaboration on developer tools, systems, or infra.
+Open to collaboration on dev tools, systems, or infra — find me below.
 
 ### Links:   
 
